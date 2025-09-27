@@ -5,7 +5,7 @@ public class TabularOutput {
         int counter = 1;
         int x = 1;
 
-
+        System.out.println("Tabular loop");
         while(x <= 5){
             int n = x;
             int n2 = x * x;

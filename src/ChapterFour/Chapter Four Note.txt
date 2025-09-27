@@ -1,0 +1,26 @@
+Algorithm is the action and the ways the actions are executed.
+
+*Pseudocode is only an informal program development aid.
+
+The sequence/order at which statement/action execute in a program is called program control
+Sequential execution refers to the step by step in which program executes according to the way/order they are written
+
+Bohm and Jacopini - Sequence Structured, selection structure and iteration structure.
+
+Selection Structure -
+ *if: select/perform an action if the condition is true or skip with the condition is false(Single selection action) 
+*if else: perform an action if the condition is true and performs another action if the condition is false(double selection action).
+*Switch: it performs many different actions depending on the value of an expression(multiple selection action)}
+
+Iteration Statement allows to repeat statement/execution so far the condition of for repetition is true.(while, do..while, for and enhance for)
+
+
+local variable declared within a block can only be called or used inside the same block, it cant be used/called outside.
+Variable must be declared before it can be used.
+
+*A sentinel value is a special value used to mark the end of a sequence, indicate termination, or signal a special condition, such as “no valid input” or “stop processing.
+
+*Sentinel-controlled iteration is often called indefinite iteration because the number of iterations is not known
+ before the loop begins executing.
+
+*Top-down, stepwise refinement

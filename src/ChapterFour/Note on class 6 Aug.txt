@@ -1,0 +1,7 @@
+When declaring a method the variable required are called parameter but when using the method the required value is called argument
+Method is needed when having atleast two duplicate statements.
+
+Java Class 7/9/2025
+Chapter Four.
+If and else is a conditional statement
+While and for loop are called itineration statement
